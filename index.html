@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="./style.css">
+  <!-- font awesome link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- google fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playwrite+NZ+Basic:wght@100..400&display=swap"
+    rel="stylesheet">
+    <!-- animate style -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+     <!-- AOS animation -->
+      <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+  <div id="container">
+    <!-- navbar -->
+    <nav>
+      <!-- logo -->
+      <img class="logo" src="./images/logo.png" alt="Logo">
+
+      <!-- links -->
+      <ul>
+        <li class="list-items"><a class="links" href="#home">HOME</a></li>
+        <li class="list-items"><a class="links" href="#about">ABOUT</a></li>
+        <li class="list-items"><a class="links" href="#skills">SKILLS</a></li>
+        <li class="list-items"><a class="links" href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+    <!-- home -->
+     <div id="home">
+      <div class="home-content">
+        <h1 class="animate_animated animate__jello" id="username">I 'm Manuthra <span id="lname">Mohan</span></h1>
+        <p id="user-details">I am an aspiring MERN stack developer.</p>
+        <a id="download" href="./images/Manuthra resume.pdf" download>View Brochure</a>
+      </div>
+      <div class="home-img">
+         <!-- shape -->
+         <img id="shape" class="group1" src="./images/bg.png" alt="shape">
+         <!-- girl -->
+         <img id="girl" class="group1" src="./images/ladyy.png" alt="girl">
+    </div>
+
+     </section>
+    <!-- about -->
+     <section id="about">
+      <div class="sectionHead">
+        <h1 class="mainHead">About Me</h1>
+        <span class="subHead">Introduction</span>
+      </div>
+      <div class="aboutBody">
+        <div data-aos="fade-up-right" class="aboutImage">
+          <img class="img1" src="./images/aboutme.png" alt="about">
+      </div>
+      <div class="aboutContent">
+        <p>I am an aspiring MERN stack developer with a strong interest in building modern web applications. I enjoy working with HTML, CSS, and JavaScript, and I am currently learning React, Node.js, Express, and MongoDB. I love creating user-friendly designs and continuously improving my skills through practice and projects..</p>
+        <div class="informations">
+          <div class="infobox">
+             <i class="fa-solid fa-user"></i>
+             <span>Manuthra Mohan</span>
+          </div>  
+          <div class="infobox">
+            <i class="fa-solid fa-phone"></i>
+            <span>7356169184</span>
+          </div>
+          <div class="infobox">
+            <i class="fa-solid fa-envelope"></i>
+            <span>manuthramohan@gmail.com</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  
+     </section>
+    <!-- skills -->
+     <section id="skill">
+      <div class="sectionHead"> 
+        <h2 class="mainHead">Skills</h2>
+        <span class="subHead">My Skills</span>
+      </div>
+
+      <div class="skillContent">
+         <div class="progressBars">
+          <!-- portraits bar -->
+           <div class="bars">
+            <h3 class="barHead">Portraits</h3>
+            <span class="barPercent">90%</span>
+            <div class="baseBar"></div>
+            <div class="baseBar portraitBar"> 
+            </div>
+           </div>
+           <!-- Landscape bar -->
+            <div class="bars">
+            <h3 class="barHead">Landscape</h3>
+            <span class="barPercent">98%</span>
+            <div class="baseBar"></div>
+            <div class="baseBar landscapeBar">  
+            </div> 
+            </div>
+
+            <!-- Editing bar -->
+            <div class="bars">
+            <h3 class="barHead">Editing</h3>
+            <span class="barPercent">85%</span>
+            <div class="baseBar"></div>
+            <div class="baseBar editBar">  
+            </div> 
+            </div>
+            <!-- wildlife bar -->
+            <div class="bars">
+            <h3 class="barHead">Wildlife</h3>
+            <span class="barPercent">70%</span>
+            <div class="baseBar"></div>
+            <div class="baseBar wildBar"></div>
+            </div>
+         </div>
+
+         <div data-aos="fade-down"
+     data-aos-easing="linear"
+     data-aos-duration="1500" class="Skillimage">
+      <img class="mySkill" src="./images/skill img.webp" alt="skill image">
+    </div>
+
+
+      </div>
+     </section>
+    <!-- contact -->
+    <section id="contact">
+      <div class="sectionHead"> 
+        <h2 class="mainHead">Contacts</h2>
+        <span class="subHead">My Contacts</span>
+      </div>
+    
+      <!-- icons -->
+       <div class="iconCollection">
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-linkedin brands"></i></a>
+        </div>
+       
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-github brands"></i></a>
+        </div>
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-twitter brands"></i></a>
+        </div>
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-instagram brands"></i></a>
+        </div>
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-whatsapp brands"></i></a>
+        </div>
+        <div class="icon">
+           <a href="www.linkedin.com/in/manuthramohan" target ="_blank"><i class="fa-brands fa-facebook brands"></i></a>
+        </div>
+      
+      </div>
+
+       
+    <!-- footer -->
+     <footer>
+        <p id="copyright">&copy; Manuthra mohan Photography Portfolio - June 2024, &reg; All Rights Reserved</p>
+        <div class="icon upArrow">
+           <a href="#container" target ="_blank"><i class="fa-solid fa-angle-up brands"></i></a>
+        </div>
+     </footer>
+
+  </div>
+</body>
+<!-- AOS script -->
+ <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+ <script>
+  AOS.init();
+</script>
+
+</html>
